@@ -1,0 +1,10 @@
+[project]
+name = "v2x-simulation"
+version = "1.0.0"
+description = "Python vehicle simulators for Blockchain V2X Security"
+requires-python = ">=3.10"
+dependencies = [
+    "web3>=6.0.0",
+    "cryptography>=41.0.0",
+    "requests>=2.31.0",
+]

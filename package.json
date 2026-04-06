@@ -1,0 +1,23 @@
+{
+  "name": "blockchain-v2x-security",
+  "version": "1.0.0",
+  "description": "Blockchain-Based V2X (Vehicle-to-Everything) Security Simulation",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "ganache": "ganache --port 8545 --deterministic",
+    "backend": "node backend/app.js",
+    "dashboard": "cd dashboard && npm run dev",
+    "test:contracts": "hardhat test"
+  },
+  "dependencies": {
+    "ethers": "^6.14.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "hardhat": "^2.19.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "ganache": "^7.9.0"
+  }
+}
