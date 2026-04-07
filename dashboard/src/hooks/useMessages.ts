@@ -7,7 +7,7 @@ export function useMessages(pollInterval = 2000) {
   const [messages, setMessages] = useState<V2XMessage[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const intervalRef = useRef<ReturnType<typeof setInterval>>();
+  const intervalRef = useRef<ReturnType<typeof setInterval>>(undefined);
 
   const fetchMessages = useCallback(async () => {
     try {

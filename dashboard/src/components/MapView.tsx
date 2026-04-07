@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useEffect } from 'react';
 import { MapContainer, TileLayer, CircleMarker, Popup, useMap } from 'react-leaflet';
 import type { V2XMessage } from '../types';
 import 'leaflet/dist/leaflet.css';
@@ -17,11 +17,11 @@ function parseGps(gps: string): [number, number] | null {
 
 function FitBounds({ positions }: { positions: [number, number][] }) {
   const map = useMap();
-  useMemo(() => {
+  useEffect(() => {
     if (positions.length > 0) {
       map.fitBounds(positions, { padding: [40, 40], maxZoom: 14 });
     }
-  }, [positions.length]);
+  }, [map, positions]);
   return null;
 }
 

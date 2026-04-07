@@ -6,7 +6,7 @@ const API_BASE = '';
 export function useStats(pollInterval = 2000) {
   const [stats, setStats] = useState<V2XStats>({ total: 0, verified: 0, tampered: 0 });
   const [connected, setConnected] = useState(false);
-  const intervalRef = useRef<ReturnType<typeof setInterval>>();
+  const intervalRef = useRef<ReturnType<typeof setInterval>>(undefined);
 
   const fetchStats = useCallback(async () => {
     try {
